@@ -323,8 +323,7 @@ int main(int argc, char *argv[])
 	event_bus_send(&msg);
 
 	/* Network ctrl */
-	simple_ctrl_init();
-	simple_ctrl_set_name("PWD SYNC");
+	simple_ctrl_init("PWD SYNC");
 	simple_ctrl_set_class_id(CLASS_ID_PWD_SYNC);
 	simple_ctrl_request_register(app_pwd_sync_request);
 

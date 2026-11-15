@@ -2,6 +2,8 @@
 SRC_DIR := esp32-common
 # SRCS_C += $(wildcard $(SRC_DIR)/*.c)
 SRCS_C += $(SRC_DIR)/simple_ctrl.c \
+          $(SRC_DIR)/tcp_crypto.c \
+          $(SRC_DIR)/ota.c \
           $(SRC_DIR)/crypto.c \
           $(SRC_DIR)/tiny-AES-c/aes.c \
 	  $(SRC_DIR)/event_bus.c
